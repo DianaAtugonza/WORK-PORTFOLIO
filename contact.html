@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Atugonza Diana Gloria</title>
+    <meta name="description" content="Get in touch with Atugonza Diana Gloria for opportunities and collaborations.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">ADG.</a>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="experience.html" class="nav-link">Experience</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="contact" style="padding-top: 150px; min-height: 100vh;">
+        <div class="container reveal">
+            <h2 class="section-title">Let's Connect</h2>
+            <p style="color: var(--text-muted); margin-bottom: 4rem; font-size: 1.2rem; max-width: 600px;">
+                I'm always open to discussing tech, web development, IT support opportunities, or potential collaborations. Feel free to reach out across any platform.
+            </p>
+            
+            <div class="contact-grid">
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope" style="color: var(--text-muted);"></i>
+                        <a href="mailto:atugonzadiana5@gmail.com">atugonzadiana5@gmail.com</a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin" style="color: var(--text-muted);"></i>
+                        <a href="https://www.linkedin.com/in/atugonza-diana-2192603b0?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer">linkedin.com/in/Atugonza Diana</a>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fab fa-github" style="color: var(--text-muted);"></i>
+                        <a href="https://github.com/DianaAtugonza" target="_blank" rel="noopener noreferrer">github.com/DianaAtugonza</a>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt" style="color: var(--text-muted);"></i>
+                        <span style="font-size: 1.1rem;">Kampala, Uganda</span>
+                    </div>
+                </div>
+
+                <!-- Form Section -->
+                <div class="contact-form-wrapper" style="background-color: var(--accent-color); padding: 3rem; border: 1px solid var(--border-color);">
+                    <form action="https://formspree.io/f/mnjlpqgb" method="POST" class="contact-form">
+                        <h3 style="margin-bottom: 2rem; font-size: 1.5rem;">Send a Message</h3>
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="What's on your mind?" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Transmit <i class="fas fa-paper-plane" style="margin-left: 8px;"></i></button>
+                    </form>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
